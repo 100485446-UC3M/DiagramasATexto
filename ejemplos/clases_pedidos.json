@@ -1,0 +1,99 @@
+{
+  "jobId": "ejemplo-clases",
+  "graph": {
+    "pages": [
+      {
+        "id": "page1",
+        "name": "page1",
+        "nodes": [
+          {
+            "id": "Customer",
+            "label": "Customer",
+            "type": "class",
+            "properties": {}
+          },
+          {
+            "id": "Order",
+            "label": "Order",
+            "type": "class",
+            "properties": {}
+          },
+          {
+            "id": "OrderLine",
+            "label": "OrderLine",
+            "type": "class",
+            "properties": {}
+          },
+          {
+            "id": "Product",
+            "label": "Product",
+            "type": "class",
+            "properties": {}
+          },
+          {
+            "id": "PaymentMethod",
+            "label": "PaymentMethod",
+            "type": "interface",
+            "properties": {}
+          },
+          {
+            "id": "CardPayment",
+            "label": "CardPayment",
+            "type": "class",
+            "properties": {}
+          },
+          {
+            "id": "TransferPayment",
+            "label": "TransferPayment",
+            "type": "class",
+            "properties": {}
+          }
+        ],
+        "edges": [
+          {
+            "id": "e1",
+            "source": "Customer",
+            "target": "Order",
+            "type": "association",
+            "label": "places"
+          },
+          {
+            "id": "e2",
+            "source": "Order",
+            "target": "OrderLine",
+            "type": "composition",
+            "label": null
+          },
+          {
+            "id": "e3",
+            "source": "OrderLine",
+            "target": "Product",
+            "type": "association",
+            "label": null
+          },
+          {
+            "id": "e4",
+            "source": "Order",
+            "target": "PaymentMethod",
+            "type": "dependency",
+            "label": "paid with"
+          },
+          {
+            "id": "e5",
+            "source": "CardPayment",
+            "target": "PaymentMethod",
+            "type": "realization",
+            "label": null
+          },
+          {
+            "id": "e6",
+            "source": "TransferPayment",
+            "target": "PaymentMethod",
+            "type": "realization",
+            "label": null
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "jobId": "ejemplo-flujo",
+  "graph": {
+    "pages": [
+      {
+        "id": "page1",
+        "name": "page1",
+        "nodes": [
+          {
+            "id": "1",
+            "label": "Start",
+            "type": "start",
+            "properties": {
+              "pinX": 1,
+              "pinY": 5
+            }
+          },
+          {
+            "id": "2",
+            "label": "Read Input",
+            "type": "process",
+            "properties": {
+              "pinX": 3,
+              "pinY": 5
+            }
+          },
+          {
+            "id": "3",
+            "label": "Validate",
+            "type": "process",
+            "properties": {
+              "pinX": 5,
+              "pinY": 5
+            }
+          },
+          {
+            "id": "4",
+            "label": "Is Valid?",
+            "type": "decision",
+            "properties": {
+              "pinX": 7,
+              "pinY": 5
+            }
+          },
+          {
+            "id": "5",
+            "label": "Process Data",
+            "type": "process",
+            "properties": {
+              "pinX": 9,
+              "pinY": 3
+            }
+          },
+          {
+            "id": "6",
+            "label": "Show Error",
+            "type": "process",
+            "properties": {
+              "pinX": 9,
+              "pinY": 7
+            }
+          },
+          {
+            "id": "7",
+            "label": "Store Result",
+            "type": "process",
+            "properties": {
+              "pinX": 11,
+              "pinY": 3
+            }
+          },
+          {
+            "id": "8",
+            "label": "End",
+            "type": "end",
+            "properties": {
+              "pinX": 13,
+              "pinY": 5
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "e1",
+            "source": "1",
+            "target": "2",
+            "label": null
+          },
+          {
+            "id": "e2",
+            "source": "2",
+            "target": "3",
+            "label": null
+          },
+          {
+            "id": "e3",
+            "source": "3",
+            "target": "4",
+            "label": null
+          },
+          {
+            "id": "e4",
+            "source": "4",
+            "target": "5",
+            "label": "Yes"
+          },
+          {
+            "id": "e5",
+            "source": "4",
+            "target": "6",
+            "label": "No"
+          },
+          {
+            "id": "e6",
+            "source": "5",
+            "target": "7",
+            "label": null
+          },
+          {
+            "id": "e7",
+            "source": "7",
+            "target": "8",
+            "label": null
+          },
+          {
+            "id": "e8",
+            "source": "6",
+            "target": "8",
+            "label": null
+          }
+        ]
+      }
+    ]
+  }
+}

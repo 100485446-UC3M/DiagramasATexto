@@ -1,0 +1,339 @@
+{
+  "jobId": "ejemplo-visio",
+  "graph": {
+    "pages": [
+      {
+        "id": "page1",
+        "name": "page1",
+        "nodes": [
+          {
+            "id": "188",
+            "label": "Property buying Flowchart",
+            "type": "shape",
+            "properties": {
+              "name": null,
+              "text": "Property buying Flowchart",
+              "master": null,
+              "shapeType": "Shape",
+              "pinX": 4.14,
+              "pinY": 11.03,
+              "width": 7.77,
+              "height": 0.56
+            }
+          },
+          {
+            "id": "239",
+            "label": "Start with an agent \nyou trust",
+            "type": "start",
+            "properties": {
+              "name": "Start/End.132",
+              "text": "Start with an agent \nyou trust",
+              "master": "2",
+              "shapeType": "Shape",
+              "pinX": 2.76,
+              "pinY": 10.16405,
+              "width": 1.336007864608472,
+              "height": 0.5344031458433889
+            }
+          },
+          {
+            "id": "257",
+            "label": "Consult with agent to determine your property wants and needs",
+            "type": "process",
+            "properties": {
+              "name": "Process.133",
+              "text": "Consult with agent to determine your property wants and needs",
+              "master": "4",
+              "shapeType": "Shape",
+              "pinX": 2.76,
+              "pinY": 8.99036017769288,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "259",
+            "label": "Review and complete paperwork",
+            "type": "process",
+            "properties": {
+              "name": "Process.135",
+              "text": "Review and complete paperwork",
+              "master": "4",
+              "shapeType": "Shape",
+              "pinX": 2.7601,
+              "pinY": 7.593033350333924,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "261",
+            "label": "Go to preferred lender,\nget pre-qualified and\npre-approval for loan amount",
+            "type": "end",
+            "properties": {
+              "name": "Process.137",
+              "text": "Go to preferred lender,\nget pre-qualified and\npre-approval for loan amount",
+              "master": "4",
+              "shapeType": "Shape",
+              "pinX": 2.76,
+              "pinY": 6.19570652297497,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "263",
+            "label": "With agent, analyze\nmarket to choose properties of interest",
+            "type": "process",
+            "properties": {
+              "name": "Process.157",
+              "text": "With agent, analyze\nmarket to choose properties of interest",
+              "master": "4",
+              "shapeType": "Shape",
+              "pinX": 2.76,
+              "pinY": 4.798379695616015,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "265",
+            "label": "View properties\nwith agent",
+            "type": "process",
+            "properties": {
+              "name": "Process.164",
+              "text": "View properties\nwith agent",
+              "master": "4",
+              "shapeType": "Shape",
+              "pinX": 2.76,
+              "pinY": 3.40105286825706,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "267",
+            "label": "A",
+            "type": "shape",
+            "properties": {
+              "name": "On-page reference.194",
+              "text": "A",
+              "master": "12",
+              "shapeType": "Shape",
+              "pinX": 2.7601,
+              "pinY": 1.5842,
+              "width": null,
+              "height": null
+            }
+          },
+          {
+            "id": "268",
+            "label": "A",
+            "type": "shape",
+            "properties": {
+              "name": "On-page reference.268",
+              "text": "A",
+              "master": "12",
+              "shapeType": "Shape",
+              "pinX": 5.6416,
+              "pinY": 10.16405,
+              "width": null,
+              "height": null
+            }
+          },
+          {
+            "id": "270",
+            "label": "Select ideal property\nand write offer to\npurchase",
+            "type": "process",
+            "properties": {
+              "name": "Process.166",
+              "text": "Select ideal property\nand write offer to\npurchase",
+              "master": "4",
+              "shapeType": "Shape",
+              "pinX": 5.6416,
+              "pinY": 8.990360177692878,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "272",
+            "label": "Negotiate\n& Counteroffer: Agreement?",
+            "type": "decision",
+            "properties": {
+              "name": "Decision.170",
+              "text": "Negotiate\n& Counteroffer: Agreement?",
+              "master": "5",
+              "shapeType": "Shape",
+              "pinX": 5.6417,
+              "pinY": 7.593033350333924,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "275",
+            "label": "Accept the contract",
+            "type": "process",
+            "properties": {
+              "name": "Process.177",
+              "text": "Accept the contract",
+              "master": "4",
+              "shapeType": "Shape",
+              "pinX": 5.6416,
+              "pinY": 6.19570652297497,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "277",
+            "label": "Secure underwriting,\nobtain loan approval",
+            "type": "process",
+            "properties": {
+              "name": "Process.179",
+              "text": "Secure underwriting,\nobtain loan approval",
+              "master": "4",
+              "shapeType": "Shape",
+              "pinX": 5.6416,
+              "pinY": 4.798379695616015,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "279",
+            "label": "Select/Contact closing attorney for title exam\nand title insurance",
+            "type": "process",
+            "properties": {
+              "name": "Process.181",
+              "text": "Select/Contact closing attorney for title exam\nand title insurance",
+              "master": "4",
+              "shapeType": "Shape",
+              "pinX": 5.6416,
+              "pinY": 3.40105286825706,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "281",
+            "label": "Schedule inspection\nand survey",
+            "type": "process",
+            "properties": {
+              "name": "Process.183",
+              "text": "Schedule inspection\nand survey",
+              "master": "4",
+              "shapeType": "Shape",
+              "pinX": 5.64,
+              "pinY": 2.003726040898107,
+              "width": 1.336007864608472,
+              "height": 0.8016047187650833
+            }
+          },
+          {
+            "id": "284",
+            "label": "Close on the\nproperty",
+            "type": "shape",
+            "properties": {
+              "name": "Start/End.185",
+              "text": "Close on the\nproperty",
+              "master": "2",
+              "shapeType": "Shape",
+              "pinX": 5.64,
+              "pinY": 0.74,
+              "width": 1.336007864608472,
+              "height": 0.5344031458433889
+            }
+          }
+        ],
+        "edges": [
+          {
+            "id": "266",
+            "source": "265",
+            "target": "267",
+            "label": null
+          },
+          {
+            "id": "256",
+            "source": "239",
+            "target": "257",
+            "label": null
+          },
+          {
+            "id": "291",
+            "source": "272",
+            "target": "263",
+            "label": "No"
+          },
+          {
+            "id": "289",
+            "source": "272",
+            "target": "275",
+            "label": "Yes"
+          },
+          {
+            "id": "283",
+            "source": "281",
+            "target": "284",
+            "label": null
+          },
+          {
+            "id": "280",
+            "source": "279",
+            "target": "281",
+            "label": null
+          },
+          {
+            "id": "278",
+            "source": "277",
+            "target": "279",
+            "label": null
+          },
+          {
+            "id": "276",
+            "source": "275",
+            "target": "277",
+            "label": null
+          },
+          {
+            "id": "271",
+            "source": "270",
+            "target": "272",
+            "label": null
+          },
+          {
+            "id": "269",
+            "source": "268",
+            "target": "270",
+            "label": null
+          },
+          {
+            "id": "264",
+            "source": "263",
+            "target": "265",
+            "label": null
+          },
+          {
+            "id": "258",
+            "source": "257",
+            "target": "259",
+            "label": null
+          },
+          {
+            "id": "260",
+            "source": "259",
+            "target": "261",
+            "label": null
+          },
+          {
+            "id": "262",
+            "source": "261",
+            "target": "263",
+            "label": null
+          }
+        ]
+      }
+    ]
+  }
+}

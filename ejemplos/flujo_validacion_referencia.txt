@@ -1,0 +1,9 @@
+This diagram represents a data processing workflow with input validation.
+
+The process begins at the Start node, which feeds into a Read Input step where external data is ingested. The data then moves to a Validate stage that checks whether the input meets the required format and constraints.
+
+A decision point ("Is Valid?") branches the flow into two paths:
+- If the data is valid, it proceeds to Process Data, where the main transformation or computation is performed. The results are then persisted in the Store Result step.
+- If the data is invalid, the flow routes to Show Error, which handles the error by notifying the user or logging the issue.
+
+Both paths converge at the End node, completing the workflow. This pattern is common in ETL pipelines, form submission handlers, and API request processing.

@@ -1,0 +1,38 @@
+@startuml
+' Las clases y relaciones de clases_pedidos.json (el JSON aún no guarda atributos,
+' métodos ni multiplicidades).
+' Primer paso propuesto: un lector que convierta este .puml en ese JSON.
+
+class Customer {
+  name : String
+  email : String
+}
+
+class Order {
+  date : Date
+  total() : Money
+}
+
+class OrderLine {
+  quantity : int
+}
+
+class Product {
+  name : String
+  price : Money
+}
+
+interface PaymentMethod {
+  pay(amount : Money) : boolean
+}
+
+class CardPayment
+class TransferPayment
+
+Customer "1" -- "*" Order : places
+Order *-- "1..*" OrderLine
+OrderLine "*" -- "1" Product
+Order ..> PaymentMethod : paid with
+CardPayment ..|> PaymentMethod
+TransferPayment ..|> PaymentMethod
+@enduml
